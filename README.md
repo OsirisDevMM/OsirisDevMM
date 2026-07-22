@@ -11,9 +11,3 @@ You can check out my progress in my pinned repositories.
 
 I’m constantly building and experimenting while I study.
 
-💡 Fun Facts
-I treat the gym like my codebase—consistency is the key to building something great.
-
-I'm a motorcycle enthusiast; there's nothing like the freedom of the road to clear my mind after a long coding session.
-
-Hobbies: coding, gym, motorcycles.
